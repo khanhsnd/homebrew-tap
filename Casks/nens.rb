@@ -1,6 +1,6 @@
 cask "nens" do
-  version "0.2.6"
-  sha256 "0961fdc79cd0508a5b53e5b412854ab65cb674e26b0b2449acffe842ccac7b83"
+  version "0.2.7"
+  sha256 "8ae5d7dbc6373e62441ed27838ed07fb9e649928b4dd4363645051163663bdef"
 
   url "https://github.com/khanhsnd/nens-k8s/releases/download/v#{version}/nens-#{version}-macos-universal.zip"
   name "Nens"
